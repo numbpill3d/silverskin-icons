@@ -1,6 +1,6 @@
 # Silverskin Icons — Chrome Folders, Tagged Sheets, Skin-Window Apps
 
-511 hand-built icons: chrome folders with black label bands, white sheets with black type tags, and every app as a tiny skin window.
+511 icon names drawn in one style: chrome folders with black label bands, white sheets with black type tags, and every app as a tiny skin window.
 
 ![screenshot-1-sheet.png](screenshots/screenshot-1-sheet.png)
 

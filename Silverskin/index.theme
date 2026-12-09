@@ -2,6 +2,7 @@
 Name=Silverskin
 Comment=Glossy chrome folders with black label bands, white sheets with black tags, and every app as a tiny skin window
 Inherits=breeze,hicolor
+FollowsColorScheme=true
 Directories=scalable/places,scalable/mimetypes,scalable/apps,scalable/devices,breeze/actions/16,breeze/actions/22,breeze/actions/24,breeze/actions/32,breeze/apps/16,breeze/apps/22,breeze/apps/32,breeze/apps/48,breeze/preferences/22,breeze/preferences/32,breeze/categories/22,breeze/devices/16,breeze/devices/22,breeze/devices/32,breeze/mimetypes/16,breeze/mimetypes/22,breeze/mimetypes/32,breeze/places/16,breeze/places/22,breeze/places/32,breeze/places/48,breeze/status/16,breeze/status/22,breeze/status/24,breeze/status/32,breeze/status/64
 
 [scalable/places]
